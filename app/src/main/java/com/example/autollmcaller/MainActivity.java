@@ -1,6 +1,7 @@
 package com.example.autollmcaller;
 
 import android.os.Bundle;
+import android.content.Intent;
 import android.view.View;
 import android.widget.Button;
 import android.util.Log;
@@ -17,6 +18,7 @@ public class MainActivity extends AppCompatActivity {
     private Button saveSettingsButton;
     private Button triggerLlmCallButton;
     private TextView llmResultTextView;
+    private Button playMiniGameButton;
 
     private static final String TAG = "MainActivity";
     private ResultStorage resultStorage;
@@ -34,6 +36,7 @@ public class MainActivity extends AppCompatActivity {
         saveSettingsButton = findViewById(R.id.saveSettingsButton);
         triggerLlmCallButton = findViewById(R.id.triggerLlmCallButton);
         llmResultTextView = findViewById(R.id.llmResultTextView);
+        playMiniGameButton = findViewById(R.id.playMiniGameButton);
 
         // Set placeholder onClick listeners
         saveSettingsButton.setOnClickListener(new View.OnClickListener() {
@@ -69,6 +72,14 @@ public class MainActivity extends AppCompatActivity {
                 String result = callLlmApi(systemPrompt);
                 llmResultTextView.setText(result);
                 Toast.makeText(MainActivity.this, "LLM Call Triggered", Toast.LENGTH_SHORT).show();
+            }
+        });
+
+        playMiniGameButton.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(MainActivity.this, GameActivity.class);
+                startActivity(intent);
             }
         });
     }
