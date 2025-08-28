@@ -15,6 +15,32 @@ body {
   image-rendering: pixelated;
 }
 
+.ui {
+  position: fixed;
+  top: 10px;
+  right: 12px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: rgba(11, 15, 26, 0.6);
+  border: 1px solid #222a3a;
+  padding: 6px 8px;
+  border-radius: 10px;
+  z-index: 10;
+}
+.ui button {
+  appearance: none;
+  background: #1f2937;
+  border: 1px solid #374151;
+  color: #e5e7eb;
+  padding: 6px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.ui button[aria-pressed="true"] { background: #86198f; border-color: #a21caf; }
+.ui input[type="range"] { width: 120px; accent-color: #16a34a; }
+.ui .toggle { display: inline-flex; gap: 6px; align-items: center; font-size: 12px; opacity: 0.9; }
+
 .overlay {
   position: fixed;
   inset: 0;
