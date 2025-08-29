@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Arena Arcade</title>
+  <link rel="stylesheet" href="./style.css">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Fast-paced 2D arena shooter on HTML5 Canvas">
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="ui" class="ui">
+    <button id="muteBtn" title="Mute/Unmute">🔊</button>
+    <input id="vol" type="range" min="0" max="1" step="0.01" value="0.8" title="Volume">
+    <label class="toggle"><input id="shakeToggle" type="checkbox" checked><span>Shake</span></label>
+  </div>
+  <div id="overlay" class="overlay">
+    <div class="panel">
+      <h1>ARENA ARCADE</h1>
+      <p>WASD / 矢印: 移動｜マウス: 照準｜クリック: 発射｜Shift/Space: ダッシュ｜P: 一時停止｜Gamepad/タッチ対応</p>
+      <button id="startBtn">スタート</button>
+    </div>
+  </div>
+  <script type="module" src="./main.js"></script>
+  
+</body>
+</html>
